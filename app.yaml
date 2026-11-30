@@ -1,0 +1,25 @@
+kind: wasmer.io/App.v0
+owner: misbah250770
+name: eduflex-laravel
+package: .
+
+env:
+  APP_NAME: EDUFLEX
+  APP_ENV: production
+  APP_DEBUG: "false"
+  APP_URL: https://eduflex-laravel.wasmer.app
+  APP_LOCALE: id
+  LOG_CHANNEL: stderr
+  DB_CONNECTION: mysql
+  DB_SSL_VERIFY_SERVER_CERT: "false"
+  SESSION_DRIVER: database
+  CACHE_STORE: database
+  QUEUE_CONNECTION: sync
+
+capabilities:
+  database:
+    engine: mysql
+
+cdn_cache:
+  enabled: false
+app_id: da_nm3IetwUE5aG
